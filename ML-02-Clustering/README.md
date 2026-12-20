@@ -104,5 +104,5 @@ ML-02-Clustering/
 ## แหล่งอ้างอิง (References)
 
 * **Dataset (`eeg_dataset.csv`):** [EEG Emotion and Stress Recognition Dataset — Kaggle](https://www.kaggle.com/datasets/freshersstaff/eeg-emotion-and-stress-recognition-dataset)
-* **Dataset (`features_raw.csv`):** [EEG Dataset — Kaggle](https://www.kaggle.com/datasets/samnikolas/eeg-dataset) (8,064 แถว × 32 ฟีเจอร์)
+* **Dataset (`features_raw.csv`):** [EEG Dataset — Kaggle](https://www.kaggle.com/datasets/samnikolas/eeg-dataset)
 
