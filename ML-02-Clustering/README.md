@@ -54,7 +54,7 @@ ML-02-Clustering/
 └── README.md
 ```
 
-## ผลการทำ Clustering
+## Clustering
 
 | ชุดข้อมูล | โมเดล | Silhouette | Davies-Bouldin |
 | :--- | :--- | ---: | ---: |
@@ -78,6 +78,30 @@ ML-02-Clustering/
 | Davies-Bouldin (ก่อนจูน) | 0.8051 | 1.3534 |
 | ตัวที่ดีสุดหลังจูน | RobustScaler (k = 3) | MinMaxScaler (k = 2) |
 | Silhouette (หลังจูน) | 0.6123 | 0.1989 |
+
+## การปรับจูนพารามิเตอร์ (Fine-Tuning K-Means)
+
+| พารามิเตอร์ | ค่าที่ทดสอบ | ผลต่อการทดลอง |
+| :--- | :--- | :--- |
+| `scaler` | `standard`, `minmax`, `robust` | `features_raw.csv` ได้ผลดีสุดเมื่อใช้ `RobustScaler` (`k = 3`, Silhouette 0.6123) ส่วน `eeg_dataset.csv` สูงสุดที่ `MinMaxScaler` (`k = 2`, Silhouette 0.1989) |
+| `n_clusters` | `2, 3, 4, 5, 6` | `k = 3` เหมาะที่สุดสำหรับ `features_raw.csv` ส่วน `eeg_dataset.csv` ค่า `k = 5` สอดคล้องกับโมเดลตั้งต้น |
+| `n_init` | `1, 10, 20` | การเพิ่มจำนวนรอบสุ่มจุดเริ่มต้นช่วยให้ผลการจัดกลุ่มเสถียรขึ้น |
+| `init` | `k-means++`, `random` | `k-means++` ช่วยให้ลู่เข้าสู่จุดศูนย์กลางได้เร็วกว่า |
+| `max_iter` | `10, 100, 300` | 100 รอบเพียงพอสำหรับการลู่เข้าในการทดลองนี้ |
+| `algorithm` | `lloyd`, `elkan` | ทั้งสองอัลกอริทึมให้ผลลัพธ์เหมือนกัน |
+
+**สรุป:** การเลือก `scaler` และค่า `k` ที่เหมาะสมส่งผลต่อค่า Silhouette และ Davies-Bouldin มากที่สุด ส่วนการปรับพารามิเตอร์อื่น ๆ ให้ผลลัพธ์ใกล้เคียงกับโมเดลตั้งต้น
+
+| กราฟเปรียบเทียบ Scaler และ `k` (`features_raw.csv`) |
+| :---: |
+| ![Tuning Scaler & k (features_raw)](dataset_features-raw/tuning_scaler_k.png) |
+| **`k = 3` ให้ผลดีที่สุดในทุก Scaler** (`RobustScaler` ได้ Silhouette สูงสุด ~0.61 และ Davies-Bouldin ต่ำสุด ~0.71) |
+
+| กราฟเปรียบเทียบ Scaler และ `k` (`eeg_dataset.csv`) |
+| :---: |
+| ![Tuning Scaler & k (eeg_dataset)](dataset_eeg-emotion-stress/tuning_scaler_k.png) |
+| **ค่าคะแนนค่อนข้างทับซ้อนกัน** โดย `StandardScaler` ที่ `k = 5` ให้ Silhouette ~0.193 และ Davies-Bouldin ~1.35 |
+
 
 ## สรุป
 
