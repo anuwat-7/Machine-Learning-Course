@@ -79,7 +79,7 @@ ML-02-Clustering/
 | ตัวที่ดีสุดหลังจูน | RobustScaler (k = 3) | MinMaxScaler (k = 2) |
 | Silhouette (หลังจูน) | 0.6123 | 0.1989 |
 
-## การปรับจูนพารามิเตอร์ (Fine-Tuning K-Means)
+## Fine-Tuning K-Means
 
 | พารามิเตอร์ | ค่าที่ทดสอบ | ผลต่อการทดลอง |
 | :--- | :--- | :--- |
