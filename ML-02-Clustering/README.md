@@ -63,10 +63,10 @@ ML-02-Clustering/
 
 **Summary:** `features_raw.csv` with `k = 3` achieves better clustering performance (Silhouette 0.5536, Davies-Bouldin 0.8051) compared to `eeg_dataset.csv` with `k = 5`.
 
-| `features_raw.csv` (`k = 3`) | `eeg_dataset.csv` (`k = 5`) |
-| :---: | :---: |
-| ![K-Means PCA features_raw](dataset_features-raw/kmeans_pca.png) | ![K-Means PCA eeg_dataset](dataset_eeg-emotion-stress/kmeans_pca.png) |
-| **PCA: K-Means (`k = 3`)** | **PCA: K-Means (`k = 5`)** |
+| EEG Cluster Visualization: PCA Comparison |
+| :---: |
+| ![PCA Comparison](pca_comparison_4panel.jpg) |
+| **PCA Comparison (`StandardScaler`)** — Comparing `k = 2` and `k = 3` for `eeg_dataset.csv` (top) and `features_raw.csv` (bottom). |
 
 
 
