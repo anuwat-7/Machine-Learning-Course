@@ -1,0 +1,11 @@
+parameter,value,inertia,n_iter,silhouette,davies_bouldin
+n_init,1,4226.59,16,0.1846,1.3673
+n_init,10,4183.01,21,0.193,1.3534
+n_init,20,4183.01,21,0.193,1.3534
+init,k-means++,4183.01,21,0.193,1.3534
+init,random,4182.78,15,0.1934,1.351
+max_iter,10,4183.82,10,0.1939,1.3568
+max_iter,100,4183.01,21,0.193,1.3534
+max_iter,300,4183.01,21,0.193,1.3534
+algorithm,lloyd,4183.01,21,0.193,1.3534
+algorithm,elkan,4183.01,21,0.193,1.3534
