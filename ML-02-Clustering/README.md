@@ -1,7 +1,5 @@
 # Lab 2: K-Means Clustering (EEG Dataset)
 
-ทำ Clustering เปรียบเทียบผล K-Means ระหว่างชุดข้อมูล EEG 2 ชุด
-
 EEG Clustering ใช้อัลกอริทึม **K-Means** เพื่อจัดกลุ่มสัญญาณสมอง (EEG) ตามการทำงานของสมองจากชุดข้อมูล 2 ชุด โดยแต่ละชุดข้อมูลจะประกอบด้วยขั้นตอนการตรวจสอบข้อมูล การเตรียมข้อมูล (Preprocessing) การจัดกลุ่ม (Clustering) การประเมินผล และการปรับจูนพารามิเตอร์ (Fine-Tuning) ซึ่งผลลัพธ์จะถูกบันทึกเป็นไฟล์ `.csv` และแสดงผลผ่านกราฟ
 
 ## Dataset and Experiment Setup
@@ -105,4 +103,3 @@ ML-02-Clustering/
 
 * **Dataset (`eeg_dataset.csv`):** [EEG Emotion and Stress Recognition Dataset — Kaggle](https://www.kaggle.com/datasets/freshersstaff/eeg-emotion-and-stress-recognition-dataset)
 * **Dataset (`features_raw.csv`):** [EEG Dataset — Kaggle](https://www.kaggle.com/datasets/samnikolas/eeg-dataset)
-
