@@ -54,21 +54,19 @@ ML-02-Clustering/
 └── README.md
 ```
 
-## Clustering Performance
+## ผลการทำ Clustering
 
-| Dataset | Model | Silhouette | Davies-Bouldin |
+| ชุดข้อมูล | โมเดล | Silhouette | Davies-Bouldin |
 | :--- | :--- | ---: | ---: |
 | `features_raw.csv` | K-Means, `k = 3` | 0.5536 | 0.8051 |
 | `eeg_dataset.csv` | K-Means, `k = 5` | 0.1930 | 1.3534 |
 
-**Summary:** `features_raw.csv` with `k = 3` achieves better clustering performance (Silhouette 0.5536, Davies-Bouldin 0.8051) compared to `eeg_dataset.csv` with `k = 5`.
+**สรุป:** `features_raw.csv` ที่ `k = 3` แบ่งกลุ่มได้ดีกว่าชัดเจน (Silhouette 0.5536, Davies-Bouldin 0.8051) เมื่อเทียบกับ `eeg_dataset.csv` ที่ `k = 5`
 
-| EEG Cluster Visualization: PCA Comparison |
+| กราฟเปรียบเทียบ PCA (4 ช่อง) |
 | :---: |
 | ![PCA Comparison](pca_comparison_4panel.png) |
-| **PCA Comparison (`StandardScaler`)** — Comparing `k = 2` and `k = 3` for `eeg_dataset.csv` (top) and `features_raw.csv` (bottom). |
-
-
+| **เปรียบเทียบผล K-Means ด้วย PCA (`StandardScaler`)** — ด้านบนคือ `eeg_dataset.csv` และด้านล่างคือ `features_raw.csv` (`k = 2` และ `k = 3`) |
 
 ## เทียบผลที่ได้
 
