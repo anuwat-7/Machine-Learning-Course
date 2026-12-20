@@ -52,6 +52,7 @@ ML-02-Clustering/
 │   ├── kmeans_pca.png
 │   └── tuning_scaler_k.png
 └── README.md
+```
 
 ## เทียบผลที่ได้
 
