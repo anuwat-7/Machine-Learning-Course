@@ -2,11 +2,6 @@
 
 ทำ Clustering เปรียบเทียบผล K-Means ระหว่างชุดข้อมูล EEG 2 ชุด
 
-## โฟลเดอร์ข้างใน
-- `dataset_features-raw/` : `features_raw.csv` (8,064 แถว, ใช้ 32 คอลัมน์)
-- `dataset_eeg-emotion-stress/` : `eeg_dataset.csv` (2,000 แถว, ใช้ 4 คอลัมน์: `eeg_mean`, `eeg_std`, `eeg_max`, `eeg_min`)
-# ML-02-Clustering
-
 EEG Clustering ใช้อัลกอริทึม **K-Means** เพื่อจัดกลุ่มสัญญาณสมอง (EEG) ตามการทำงานของสมองจากชุดข้อมูล 2 ชุด โดยแต่ละชุดข้อมูลจะประกอบด้วยขั้นตอนการตรวจสอบข้อมูล การเตรียมข้อมูล (Preprocessing) การจัดกลุ่ม (Clustering) การประเมินผล และการปรับจูนพารามิเตอร์ (Fine-Tuning) ซึ่งผลลัพธ์จะถูกบันทึกเป็นไฟล์ `.csv` และแสดงผลผ่านกราฟ
 
 ## Dataset and Experiment Setup
@@ -81,8 +76,6 @@ ML-02-Clustering/
 
 ## Fine-Tuning K-Means
 
-## การปรับจูนพารามิเตอร์ (Fine-Tuning K-Means)
-
 | กราฟเปรียบเทียบ Scaler และ `k` (`features_raw.csv`) |
 | :---: |
 | ![Tuning Scaler & k (features_raw)](dataset_features-raw/tuning_scaler_k.png) |
@@ -104,9 +97,6 @@ ML-02-Clustering/
 
 **สรุป:** การเลือก `scaler` และค่า `k` ที่เหมาะสมส่งผลต่อค่า Silhouette และ Davies-Bouldin มากที่สุด ส่วนการปรับพารามิเตอร์อื่น ๆ ให้ผลลัพธ์ใกล้เคียงกับโมเดลตั้งต้น
 
-
-## สรุป
-
 ## สรุปผล (Summary)
 
 จากผลการทำ K-Means Clustering เปรียบเทียบระหว่างชุดข้อมูล EEG ทั้ง 2 ชุด พบว่า **`features_raw.csv`** (32 ฟีเจอร์) แบ่งกลุ่มได้ชัดเจนกว่ามาก โดยได้ค่า Silhouette สูงสุดที่ **0.6123** เมื่อใช้ `RobustScaler` (`k = 3`) ในขณะที่ **`eeg_dataset.csv`** (4 ฟีเจอร์สถิติพื้นฐาน) มีการทับซ้อนของข้อมูลสูง ทำให้ค่า Silhouette อยู่ที่ประมาณ **0.17–0.19** (สูงสุด **0.1989** ด้วย `MinMaxScaler`, `k = 2`) การคัดเลือกฟีเจอร์ที่เหมาะสมและการปรับค่า `scaler` กับ `k` จึงเป็นปัจจัยสำคัญที่ช่วยเพิ่มประสิทธิภาพการจัดกลุ่ม
@@ -114,4 +104,5 @@ ML-02-Clustering/
 ## แหล่งอ้างอิง (References)
 
 * **Dataset (`eeg_dataset.csv`):** [EEG Emotion and Stress Recognition Dataset — Kaggle](https://www.kaggle.com/datasets/freshersstaff/eeg-emotion-and-stress-recognition-dataset)
-* **Dataset (`features_raw.csv`):** ชุดข้อมูลสัญญาณ EEG (8,064 แถว × 32 )
+* **Dataset (`features_raw.csv`):** [EEG Dataset — Kaggle](https://www.kaggle.com/datasets/samnikolas/eeg-dataset) (8,064 แถว × 32 ฟีเจอร์)
+
