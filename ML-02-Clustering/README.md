@@ -7,7 +7,7 @@
 - `dataset_eeg-emotion-stress/` : `eeg_dataset.csv` (2,000 แถว, ใช้ 4 คอลัมน์: `eeg_mean`, `eeg_std`, `eeg_max`, `eeg_min`)
 # ML-02-Clustering
 
-EEG Clustering is a Python project that uses **K-Means** to group EEG signals based on brain activity across two datasets. Each dataset includes data checking, preprocessing, clustering, performance evaluation, and parameter fine-tuning. The results are saved as `.csv` files and displayed using graphs.
+EEG Clustering เป็นโปรเจกต์ Python ที่ใช้อัลกอริทึม **K-Means** เพื่อจัดกลุ่มสัญญาณสมอง (EEG) ตามการทำงานของสมองจากชุดข้อมูล 2 ชุด โดยแต่ละชุดข้อมูลจะประกอบด้วยขั้นตอนการตรวจสอบข้อมูล การเตรียมข้อมูล (Preprocessing) การจัดกลุ่ม (Clustering) การประเมินผล และการปรับจูนพารามิเตอร์ (Fine-Tuning) ซึ่งผลลัพธ์จะถูกบันทึกเป็นไฟล์ `.csv` และแสดงผลผ่านกราฟ
 
 ## Dataset and Experiment Setup
 
