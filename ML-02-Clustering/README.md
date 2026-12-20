@@ -54,6 +54,22 @@ ML-02-Clustering/
 └── README.md
 ```
 
+## Clustering Performance
+
+| Dataset | Model | Silhouette | Davies-Bouldin |
+| :--- | :--- | ---: | ---: |
+| `features_raw.csv` | K-Means, `k = 3` | 0.5536 | 0.8051 |
+| `eeg_dataset.csv` | K-Means, `k = 5` | 0.1930 | 1.3534 |
+
+**Summary:** `features_raw.csv` with `k = 3` achieves better clustering performance (Silhouette 0.5536, Davies-Bouldin 0.8051) compared to `eeg_dataset.csv` with `k = 5`.
+
+| `features_raw.csv` (`k = 3`) | `eeg_dataset.csv` (`k = 5`) |
+| :---: | :---: |
+| ![K-Means PCA features_raw](dataset_features-raw/kmeans_pca.png) | ![K-Means PCA eeg_dataset](dataset_eeg-emotion-stress/kmeans_pca.png) |
+| **PCA: K-Means (`k = 3`)** | **PCA: K-Means (`k = 5`)** |
+
+
+
 ## เทียบผลที่ได้
 
 | หัวข้อ | features_raw.csv | eeg_dataset.csv |
