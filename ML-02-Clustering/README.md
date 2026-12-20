@@ -111,3 +111,7 @@ ML-02-Clustering/
 
 จากผลการทำ K-Means Clustering เปรียบเทียบระหว่างชุดข้อมูล EEG ทั้ง 2 ชุด พบว่า **`features_raw.csv`** (32 ฟีเจอร์) แบ่งกลุ่มได้ชัดเจนกว่ามาก โดยได้ค่า Silhouette สูงสุดที่ **0.6123** เมื่อใช้ `RobustScaler` (`k = 3`) ในขณะที่ **`eeg_dataset.csv`** (4 ฟีเจอร์สถิติพื้นฐาน) มีการทับซ้อนของข้อมูลสูง ทำให้ค่า Silhouette อยู่ที่ประมาณ **0.17–0.19** (สูงสุด **0.1989** ด้วย `MinMaxScaler`, `k = 2`) การคัดเลือกฟีเจอร์ที่เหมาะสมและการปรับค่า `scaler` กับ `k` จึงเป็นปัจจัยสำคัญที่ช่วยเพิ่มประสิทธิภาพการจัดกลุ่ม
 
+## แหล่งอ้างอิง (References)
+
+* **Dataset (`eeg_dataset.csv`):** [EEG Emotion and Stress Recognition Dataset — Kaggle](https://www.kaggle.com/datasets/freshersstaff/eeg-emotion-and-stress-recognition-dataset)
+* **Dataset (`features_raw.csv`):** ชุดข้อมูลสัญญาณ EEG (8,064 แถว × 32 ฟีเจอร์) *(เติมลิงก์ที่ดาวน์โหลดมาได้เลยครับ)*
