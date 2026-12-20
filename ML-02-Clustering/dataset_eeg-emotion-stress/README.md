@@ -24,11 +24,3 @@ dataset_eeg-emotion-stress/
 ├── tuning_scaler_k.png    # กราฟเปรียบเทียบ Scaler และ k
 └── README.md
 ```
-## Fine-Tuning Results
-
-| Scaler and k |
-| :---: |
-| ![Tuning Scaler & k](tuning_scaler_k.png) |
-| *Comparing Silhouette Score and Davies-Bouldin Index across scalers and k (`eeg_dataset.csv`).* |
-
-* **StandardScaler (k = 5):** ให้ค่า Silhouette สูงสุดในกลุ่ม `k = 5` (~0.193) และ Davies-Bouldin Index ต่ำ (~1.35) สอดคล้องกับการเลือก `k = 5` เป็นโมเดลหลัก
