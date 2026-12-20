@@ -114,4 +114,4 @@ ML-02-Clustering/
 ## แหล่งอ้างอิง (References)
 
 * **Dataset (`eeg_dataset.csv`):** [EEG Emotion and Stress Recognition Dataset — Kaggle](https://www.kaggle.com/datasets/freshersstaff/eeg-emotion-and-stress-recognition-dataset)
-* **Dataset (`features_raw.csv`):** ชุดข้อมูลสัญญาณ EEG (8,064 แถว × 32 ฟีเจอร์) *(เติมลิงก์ที่ดาวน์โหลดมาได้เลยครับ)*
+* **Dataset (`features_raw.csv`):** ชุดข้อมูลสัญญาณ EEG (8,064 แถว × 32 )
