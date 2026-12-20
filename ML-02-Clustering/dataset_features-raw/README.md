@@ -1,6 +1,6 @@
 # EEG Signal Clustering with K-Means (ML-02 Clustering)
 
-โปรเจกต์การทำ Unsupervised Learning (Clustering) เพื่อจัดกลุ่มข้อมูลสัญญาณสมอง (EEG) ด้วยอัลกอริทึม **K-Means** พร้อมการประเมินผลและการปรับจูนพารามิเตอร์ (Fine-Tuning)
+การทำ Unsupervised Learning (Clustering) เพื่อจัดกลุ่มข้อมูลสัญญาณสมอง (EEG) ด้วยอัลกอริทึม **K-Means** พร้อมการประเมินผลและการปรับจูนพารามิเตอร์ (Fine-Tuning)
 
 ## Dataset
 * **File:** `features_raw.csv`
@@ -23,11 +23,3 @@ dataset_features-raw/
 ├── tuning_scaler_k.png    # กราฟเปรียบเทียบ Scaler และ k
 └── README.md
 ```
-## Fine-Tuning Results
-
-| Scaler and k |
-| :---: |
-| ![Tuning Scaler & k](tuning_scaler_k.png) |
-| *Comparing Silhouette Score and Davies-Bouldin Index across scalers and k (`features_raw.csv`).* |
-
-* **k = 3:** ให้ผลลัพธ์โดดเด่นที่สุดในทุก Scaler โดย **RobustScaler** ได้ Silhouette สูงสุด (~0.61) และ Davies-Bouldin ต่ำสุด (~0.71) ส่วน **StandardScaler** ได้ Silhouette (~0.55) และ Davies-Bouldin (~0.80)
