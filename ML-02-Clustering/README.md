@@ -81,6 +81,7 @@ ML-02-Clustering/
 
 ## Fine-Tuning K-Means
 
+## การปรับจูนพารามิเตอร์ (Fine-Tuning K-Means)
 
 | กราฟเปรียบเทียบ Scaler และ `k` (`features_raw.csv`) |
 | :---: |
@@ -91,6 +92,7 @@ ML-02-Clustering/
 | :---: |
 | ![Tuning Scaler & k (eeg_dataset)](dataset_eeg-emotion-stress/tuning_scaler_k.png) |
 | **ค่าคะแนนค่อนข้างทับซ้อนกัน** โดย `StandardScaler` ที่ `k = 5` ให้ Silhouette ~0.193 และ Davies-Bouldin ~1.35 |
+
 | พารามิเตอร์ | ค่าที่ทดสอบ | ผลต่อการทดลอง |
 | :--- | :--- | :--- |
 | `scaler` | `standard`, `minmax`, `robust` | `features_raw.csv` ได้ผลดีสุดเมื่อใช้ `RobustScaler` (`k = 3`, Silhouette 0.6123) ส่วน `eeg_dataset.csv` สูงสุดที่ `MinMaxScaler` (`k = 2`, Silhouette 0.1989) |
