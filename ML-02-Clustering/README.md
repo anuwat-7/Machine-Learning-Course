@@ -65,7 +65,7 @@ ML-02-Clustering/
 
 | EEG Cluster Visualization: PCA Comparison |
 | :---: |
-| ![PCA Comparison](pca_comparison_4panel.jpg) |
+| ![PCA Comparison](pca_comparison_4panel.png) |
 | **PCA Comparison (`StandardScaler`)** — Comparing `k = 2` and `k = 3` for `eeg_dataset.csv` (top) and `features_raw.csv` (bottom). |
 
 
