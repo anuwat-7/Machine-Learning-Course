@@ -1,0 +1,13 @@
+,accuracy_drop
+IBI_variation,0.2038
+RR_variation,0.1758
+RR_jump,0.1343
+heart_rate,0.087
+Pseg,0.0735
+Tseg,0.0528
+QTseg,0.0499
+PTseg,0.0396
+ECGseg,0.029
+QRSseg,0.0279
+PQseg,0.0228
+STseg,0.0155

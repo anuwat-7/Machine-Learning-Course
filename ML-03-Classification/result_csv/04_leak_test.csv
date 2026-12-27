@@ -1,0 +1,7 @@
+experiment,n_features,random_split,block_split
+A: 54 features + RECORD,55,0.999,0.912
+B: 54 features,54,0.964,0.912
+C: sampling rate only,1,0.77,0.756
+D: exact heart rate only,1,0.752,0.726
+E: rounded heart rate only,1,0.431,0.438
+F: 12 clean features,12,0.733,0.725
